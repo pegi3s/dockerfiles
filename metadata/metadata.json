@@ -10418,5 +10418,70 @@
       "bioprotocol": "content=BUSCO%20genome%20assembly%20completeness",
       "bioprotocol_exchange": "content=BUSCO%20genome%20assembly%20completeness"
     }
+  },
+  {
+    "name": "fastamodeller",
+    "description": "Synthetic DNA, RNA and protein sequence generation",
+    "project_active": true,
+    "status": "Usable",
+    "recommended": [
+      {
+        "version": "1.0.0",
+        "date": "01/12/2026"
+      }
+    ],
+    "latest": "1.0.0",
+    "bug_found": [],
+    "not_working": [],
+    "no_longer_tested": [],
+    "manual_url": "https://pypi.org/project/fastamodeller/",
+    "source_url": "https://github.com/Dannyzimmer/fastaModeller",
+    "comments": [
+      "The input configuration file must be in JSON format. A template can be created with: docker run --rm -v /your/data/dir:/data pegi3s/fastamodeller fastamodeller template /data",
+      "The command 'fastaModeller' is also available as an alias of 'fastamodeller'."
+    ],
+    "gui": false,
+    "podman": "untested",
+    "singularity": "untested",
+    "invocation_general": "docker run --rm -v /your/data/dir:/data pegi3s/fastamodeller",
+    "usual_invocation_specific": "fastamodeller generate /data/config.json -o /data/output.fasta -r /data/report.txt",
+    "usual_invocation_specific_comments": [
+      "'config.json' is the JSON configuration file describing the sequences to generate.",
+      "'output.fasta' is the generated FASTA file.",
+      "'report.txt' is the generation report file (optional)."
+    ],
+    "test_invocation_specific": "fastamodeller generate /data/test/data/fasta_config.json -o /data/test/results/output.fasta",
+    "test_data_url": "http://evolution6.i3s.up.pt/static/pegi3s/dockerfiles/input_test_data/fastamodeller.zip",
+    "test_results_url": "http://evolution6.i3s.up.pt/static/pegi3s/dockerfiles/output_test_data/fastamodeller_output.zip",
+    "icon": "",
+    "input_data_type": [
+      "json"
+    ],
+    "auto_tests": [
+      {
+        "docker_image": "pegi3s/fastamodeller:1.0.0",
+        "input_files": [
+          "http://evolution6.i3s.up.pt/static/pegi3s/dockerfiles/input_test_data/fastamodeller.zip"
+        ],
+        "output_dir": "fastamodeller_output",
+        "output_file": "output.fasta",
+        "add_config": "",
+        "commands": "fastamodeller generate /data/input_data/fastamodeller/fasta_config.json -o /data/output_folder/fastamodeller_output/output.fasta -q"
+      },
+      {
+        "docker_image": "pegi3s/fastamodeller:1.0.0",
+        "input_files": [],
+        "output_dir": "fastamodeller_template_output",
+        "output_file": "fasta_config.json",
+        "add_config": "",
+        "commands": "fastamodeller template /data/output_folder/fastamodeller_template_output"
+      }
+    ],
+    "custom_searches": {
+      "pubmed": "term=fastaModeller",
+      "scholar": "q=fastaModeller",
+      "bioprotocol": "content=fastaModeller",
+      "bioprotocol_exchange": "content=fastaModeller"
+    }
   }
 ]

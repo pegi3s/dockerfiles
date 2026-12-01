@@ -223,6 +223,7 @@ DIO:0003459	cd-hit
 DIO:0003459	roary
 DIO:0003460	maxbin2
 DIO:0003460	plasflow
+DIO:0003481	fastamodeller
 DIO:0003481	seqmodeller
 DIO:0003658	r_data-analysis
 DIO:0003662	autoaugustus
