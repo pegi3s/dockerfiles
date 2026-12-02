@@ -6886,14 +6886,15 @@
     "status": "Usable",
     "recommended": [
       {
-        "version": "2.15.2",
-        "date": "24/08/2026"
+        "version": "2.16.5",
+        "date": "02/12/2026"
       }
     ],
-    "latest": "2.15.2",
+    "latest": "2.16.5",
     "bug_found": [],
     "not_working": [],
     "no_longer_tested": [
+      "2.15.2",
       "2.11.0"
     ],
     "manual_url": "https://github.com/trinityrnaseq/trinityrnaseq/wiki",
