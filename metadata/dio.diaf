@@ -18,6 +18,7 @@ DIO:0000326	gotree
 DIO:0000326	newick_utils
 DIO:0000326	rootdigger
 DIO:0000326	tree_snatcher_plus
+DIO:0000331	esm-variants
 DIO:0000335	bioconvert
 DIO:0000335	biopython_utilities
 DIO:0000335	haddock-tools

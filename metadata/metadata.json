@@ -7488,7 +7488,9 @@
     "latest": "2.0.0",
     "bug_found": [],
     "not_working": [],
-    "no_longer_tested": ["1.0.0"],
+    "no_longer_tested": [
+      "1.0.0"
+    ],
     "manual_url": "http://evolution6.i3s.up.pt/static/auto-p2docking/docs/",
     "source_url": "https://github.com/pegi3s/auto-p2docking",
     "comments": [],
@@ -10482,6 +10484,64 @@
       "scholar": "q=fastaModeller",
       "bioprotocol": "content=fastaModeller",
       "bioprotocol_exchange": "content=fastaModeller"
+    }
+  },
+  {
+    "name": "esm-variants",
+    "description": "missense variant effect prediction",
+    "project_active": true,
+    "status": "Usable",
+    "recommended": [
+      {
+        "version": "2023",
+        "date": "04/12/2026"
+      }
+    ],
+    "latest": "2023",
+    "bug_found": [],
+    "not_working": [],
+    "no_longer_tested": [],
+    "manual_url": "",
+    "source_url": "https://github.com/ntranoslab/esm-variants",
+    "comments": [
+      "The ESM model weights are downloaded automatically on the first run.",
+      "A GPU is used automatically when available; otherwise the CPU is used and the analysis is much slower."
+    ],
+    "gui": false,
+    "gui_command": "",
+    "podman": "untested",
+    "singularity": "untested",
+    "invocation_general": "docker run --rm -v /your/data/dir:/data pegi3s/esm-variants",
+    "usual_invocation_specific": "python3 /usr/local/bin/main.py --mode missense --input-fasta-file /data/input.fasta --output-csv-file /data/output/esm_scores.csv",
+    "usual_invocation_specific_comments": [
+      "Use --mode missense to score all possible missense mutations from a protein FASTA file or --mode multi to score multi-residue mutations from a CSV file.",
+      "Use --model-name to select a different ESM model (default: esm1b_t33_650M_UR50S).",
+      "In multi mode, the input CSV must contain the wt_seq, mut_seq and start_pos columns."
+    ],
+    "test_invocation_specific": "python3 /usr/local/bin/main.py --mode missense --input-fasta-file /data/test/data/2ZA4_1.fasta --output-csv-file /data/test/results/esm-variants_output/esm_scores.csv",
+    "test_data_url": "http://evolution6.i3s.up.pt/static/pegi3s/dockerfiles/input_test_data/2ZA4_1.fasta",
+    "test_results_url": "",
+    "icon": "",
+    "input_data_type": [
+      "fasta"
+    ],
+    "auto_tests": [
+      {
+        "docker_image": "pegi3s/esm-variants:2023",
+        "input_files": [
+          "2ZA4_1.fasta"
+        ],
+        "output_dir": "esm-variants_output",
+        "output_file": "esm_scores.csv",
+        "add_config": "",
+        "commands": "python3 /usr/local/bin/main.py --mode missense --input-fasta-file /data/input_data/2ZA4_1.fasta --output-csv-file /data/output_folder/esm-variants_output/esm_scores.csv > /dev/null 2>&1"
+      }
+    ],
+    "custom_searches": {
+      "pubmed": "term=ESM+AND+variant+effect+prediction",
+      "scholar": "q=ESM variant effect prediction",
+      "bioprotocol": "content=ESM%20variant%20effect%20prediction",
+      "bioprotocol_exchange": "content=ESM%20variant%20effect%20prediction"
     }
   }
 ]
