@@ -18,7 +18,7 @@
 FROM pegi3s/docker:29.0.1
 
 RUN apt-get update && \
-	apt-get install -y wget
+	apt-get install -y wget python3 python3-requests
 
 RUN mkdir -p /opt/scripts && wget https://github.com/stedolan/jq/releases/download/jq-1.6/jq-linux64 -O /opt/scripts/jq-linux64
 

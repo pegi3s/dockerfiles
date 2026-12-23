@@ -33,6 +33,7 @@ These utilities are alphabetically listed bellow along with comprehensive explan
    * [pisa_xml_extract](#pisa_xml_extract)
    * [tm_align_hit_extract](#tm_align_hit_extract)
    * [rmlastline](#rmlastline)
+   * [search_uniprot_alphafold](#search_uniprot_alphafold)
 
 
 ## `backup_file`
@@ -736,3 +737,16 @@ You should adapt and run the following command: `docker run --rm -v /your/data/d
 In this command, you should replace:
 - `/your/data/dir` to point to the directory that contains the input file you want to process.
 - `/data/file*.txt` to the actual names of your input files.
+
+## `search_uniprot_alphafold`
+
+The `search_uniprot_alphafold` python script searches the UniProt database for an entry that matches the gene and taxonomic group, and them searches for the corresponding structure in the AlphaFold database. It provides a summary of what has been found, as well as the links to the corresponding structures.
+
+You should adapt and run the following command: `docker run --rm -it pegi3s/utilities search_uniprot_alphafold.py`
+
+When the script is executed, it will ask for the name of the gene and then for the name of the taxonomic group. For instance:
+
+```
+Gene or protein name: GULO
+Species or taxon (e.g., Homo sapiens, Primates): Mus
+```

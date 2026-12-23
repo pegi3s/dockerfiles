@@ -39,10 +39,15 @@ The list of utilities is presented below, please refer to [this manual](https://
 - `pisa_xml_extract`: extracts information regarding the number of interface residues and the interface area from XML files generated using [PDBePISA](https://www.ebi.ac.uk/pdbe/pisa/).
 - `tm_align_hit_extract`: extracts the hit region of sequence 2 from a TM-align output file generated with the `pegi3s/tmtools` Docker image (1.0.1 or above; it may work with other outputs as well). Input may be a single file or a directory with files.
 - `rmlastline`: removes the last line of one or more files. Note that this command modifies the files passed as parameters.
+- `search_uniprot_alphafold`: searches the UniProt database for an entry that matches the gene and taxonomic group, and them searches for the corresponding structure in the AlphaFold database. It provides a summary of what has been found, as well as the links to the corresponding structures.
 
 # Changelog
 
 The `latest` tag contains always the most recent version.
+
+## [0.26.0] - 23/12/2026
+
+- Add the `search_uniprot_alphafold` utility.
 
 ## [0.24.0] - 27/04/2026
 
