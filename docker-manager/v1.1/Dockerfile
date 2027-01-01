@@ -1,5 +1,6 @@
 #
-#   Copyright 2018-2025 Hugo López-Fernández, Pedro M. Ferreira, Miguel
+#   Copyright 2018-2027 Hugo López-Fernández, Pedro M. Ferreira, Miguel
+
 
 #   Reboiro-Jato, Cristina P. Vieira, and Jorge Vieira
 #
